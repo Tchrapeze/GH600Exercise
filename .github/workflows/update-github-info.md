@@ -16,7 +16,9 @@ network:
 tools:
   edit:
   web-fetch:
-engine: copilot
+engine:
+  id: copilot
+  copilot-sdk: true
 safe-outputs:
   create-pull-request:
     allowed-files:
