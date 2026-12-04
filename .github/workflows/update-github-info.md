@@ -10,6 +10,7 @@ permissions:
 strict: true
 network:
   allowed:
+    - awesome-copilot.github.com
     - github.blog
     - github.com
 tools:
@@ -30,10 +31,11 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and the current `site/content/github-info.md` before editing. Fetch both:
+Read `notes/mona-notes.md` and the current `site/content/github-info.md` before editing. Fetch these sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Identify recent announcements that offer practical value to developers and are not already represented on the page. Verify details from the official source pages, keep summaries short and practical, and link each addition to its source. Preserve the page's existing structure and useful content; do not speculate, repeat existing items, or make unrelated edits.
 
